@@ -1,0 +1,169 @@
+/* Base styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.pa {
+    font-size: 23px;
+}
+
+.p1 {
+    font-weight: 600;
+}
+
+.foot {
+    font-size: 19px;
+}
+
+.icon {
+    font-size: 50px;
+    color: blue;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.z {
+    border: 1px solid red;
+}
+
+.u1 {
+    list-style-type: none;
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+.u1 a {
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.u1 a:hover {
+    text-decoration: underline;
+}
+
+.ico {
+    font-size: 18px;
+    color: grey;
+}
+
+/* Images: use the full available width without stretching */
+.profile-image {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Prevent long headings, links and dates from breaking the layout */
+.card,
+.card-body,
+.card-header,
+.row > [class*="col-"] {
+    min-width: 0;
+}
+
+.card h1,
+.card h2,
+.card h5,
+.card h6,
+.card p,
+.card a {
+    overflow-wrap: anywhere;
+}
+
+.card h1,
+.card .h1 {
+    font-size: clamp(1.45rem, 4vw, 2.5rem);
+}
+
+.card h2,
+.card .h2 {
+    font-size: clamp(1.15rem, 3vw, 1.8rem);
+}
+
+blockquote p {
+    overflow-wrap: anywhere;
+}
+
+.fa-stack {
+    flex: 0 0 2.5em;
+}
+
+/* Tablet and mobile */
+@media (max-width: 991.98px) {
+    .container {
+        max-width: 100%;
+    }
+
+    .pa {
+        font-size: 20px;
+    }
+
+    .icon {
+        font-size: 42px;
+    }
+
+    .card {
+        margin-bottom: 1rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .pa {
+        font-size: 18px;
+    }
+
+    .p1 {
+        font-size: 1rem;
+    }
+
+    .foot {
+        font-size: 15px;
+    }
+
+    .icon {
+        font-size: 32px;
+        margin-right: 6px;
+    }
+
+    .card .d-flex {
+        min-width: 0;
+    }
+
+    .card h6 {
+        font-size: 0.8rem;
+    }
+
+    .profile-image {
+        max-height: 420px;
+    }
+
+    .input-group {
+        max-width: 100%;
+    }
+
+    .input-group-text {
+        white-space: nowrap;
+    }
+}
